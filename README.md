@@ -38,6 +38,7 @@ When I'm not coding, I explore new technologies, contribute to open-source proje
 ![NoSQL](https://img.shields.io/badge/NoSQL-%23E4405F.svg?style=for-the-badge&logo=apache&logoColor=white)&nbsp;
 ![SQL](https://img.shields.io/badge/SQL-%23007ACC.svg?style=for-the-badge&logo=databricks&logoColor=white)&nbsp;
 ![OnBase](https://img.shields.io/badge/OnBase-%23005B99.svg?style=for-the-badge&logo=hyland&logoColor=white)&nbsp;
+![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)&nbsp;
 
 
 ### 🧰 &nbsp;Version Controll & Tools 
